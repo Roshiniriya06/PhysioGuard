@@ -92,6 +92,4 @@ By combining human pose estimation with exercise analysis, the project explores 
 - Personalised exercise performance tracking.
 - Progress monitoring over multiple workout sessions.
 
----
 
-*PhysioGuard – Making exercise monitoring smarter through Artificial Intelligence and Computer Vision.*
